@@ -1,0 +1,61 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+parts/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data files (large — not tracked in Git)
+data/raw/
+data/processed/
+
+# Reports and outputs — exclude temporary/cache files only
+# Final deliverables are intentionally NOT excluded so they can be tracked in Git:
+#   reports/*.html   <- HTML profiling report (KEEP)
+#   reports/*.pdf    <- PDF report (KEEP)
+#   reports/*.png    <- Visualizations (KEEP)
+#   reports/*.jpg    <- Visualizations (KEEP)
+#   reports/*.svg    <- Visualizations (KEEP)
+reports/*.ipynb_checkpoints/
+reports/.~lock.*
+reports/*.tmp
+reports/*.log
+/test.ipynb
+/sql/nyc311_sql_tasks_simplified.sql
